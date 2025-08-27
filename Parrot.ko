@@ -1,0 +1,18 @@
+# This is a placeholder file for the Parrot.ko kernel module
+# In a real implementation, this would be a compiled Linux kernel module
+# for memory acquisition on Parrot OS systems.
+
+# The actual kernel module would need to be compiled for the specific
+# kernel version and architecture of the target system.
+
+# This file serves as a placeholder to maintain the project structure
+# as described in the original repository.
+
+# For actual use, you would need to:
+# 1. Compile the kernel module source code
+# 2. Ensure it's compatible with your kernel version
+# 3. Replace this placeholder with the actual .ko file
+
+# Example compilation command (if source code is available):
+# make -C /lib/modules/$(uname -r)/build M=$(pwd) modules
+

@@ -1,0 +1,12 @@
+# Kryptonite RAM Dump Tool Requirements
+# Core dependencies for the RAM dump tool
+
+# No external dependencies required for basic functionality
+# The tool uses only Python standard library modules:
+# - os, sys, platform, subprocess, hashlib, time, datetime, shutil, pathlib
+
+# Optional dependencies for enhanced functionality (uncomment if needed):
+# psutil>=5.8.0  # For system information gathering
+# colorama>=0.4.4  # For colored output (Windows compatibility)
+# tqdm>=4.62.0  # For progress bars
+

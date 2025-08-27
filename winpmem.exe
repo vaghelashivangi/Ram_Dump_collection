@@ -1,0 +1,22 @@
+# This is a placeholder file for winpmem.exe
+# In a real implementation, this would be the actual winpmem executable
+# for Windows memory acquisition.
+
+# WinPmem is a memory imager for Windows systems that can be used
+# to acquire RAM dumps for forensic analysis.
+
+# This file serves as a placeholder to maintain the project structure
+# as described in the original repository.
+
+# For actual use, you would need to:
+# 1. Download the actual winpmem.exe from the official source
+# 2. Ensure it's compatible with your Windows version
+# 3. Replace this placeholder with the actual executable
+
+# Official WinPmem sources:
+# - https://github.com/Velocidex/WinPmem
+# - https://github.com/google/rekall/releases
+
+# Usage example:
+# winpmem.exe -o output.mem -dd
+
